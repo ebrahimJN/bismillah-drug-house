@@ -1,0 +1,278 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #d7f8e8, #eef7ff);
+    min-height: 100vh;
+    color: #333;
+}
+
+.auth-container {
+    width: 95%;
+    max-width: 450px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    border: 2px solid #198754;
+}
+
+.logo-box {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo-circle {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 12px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #198754, #0d6efd);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 32px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.logo-box h1 {
+    font-size: 28px;
+    color: #198754;
+    margin-bottom: 5px;
+}
+
+.logo-box p {
+    color: #666;
+    font-size: 14px;
+}
+
+input, button {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #198754;
+    box-shadow: 0 0 6px rgba(25,135,84,0.3);
+}
+
+button {
+    background: linear-gradient(135deg, #198754, #0d6efd);
+    color: white;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-1px);
+    opacity: 0.95;
+}
+
+a {
+    text-decoration: none;
+    color: #0d6efd;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.message {
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.success {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+.error {
+    background: #f8d7da;
+    color: #842029;
+}
+
+.dashboard-wrapper {
+    width: 95%;
+    max-width: 1350px;
+    margin: 25px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.10);
+    border: 2px solid #198754;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.topbar h2 {
+    color: #198754;
+    font-size: 24px;
+}
+
+.logout-btn {
+    background: #dc3545;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.logout-btn:hover {
+    text-decoration: none;
+    background: #bb2d3b;
+}
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 16px;
+    color: white;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.card h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.card1 { background: linear-gradient(135deg, #0d6efd, #4dabf7); }
+.card2 { background: linear-gradient(135deg, #198754, #51cf66); }
+.card3 { background: linear-gradient(135deg, #dc3545, #ff6b6b); }
+
+.section-box {
+    background: #f9fcff;
+    border: 2px solid #d9ecff;
+    padding: 20px;
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.section-box h3 {
+    color: #0d6efd;
+    margin-bottom: 12px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+}
+
+.search-form {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-form input {
+    flex: 1;
+    min-width: 250px;
+}
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    min-width: 950px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 11px;
+    text-align: center;
+    font-size: 14px;
+}
+
+th {
+    background: #0d6efd;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background: #f8fbff;
+}
+
+.action-btn {
+    padding: 7px 12px;
+    border-radius: 8px;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    display: inline-block;
+    margin: 2px;
+}
+
+.edit-btn {
+    background: #ffc107;
+    color: #000;
+}
+
+.delete-btn {
+    background: #dc3545;
+}
+
+.edit-btn:hover, .delete-btn:hover {
+    opacity: 0.9;
+    text-decoration: none;
+}
+
+.footer-note {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 12px;
+}
+
+@media (max-width: 768px) {
+    .topbar h2 {
+        font-size: 20px;
+    }
+
+    .card p {
+        font-size: 20px;
+    }
+}
